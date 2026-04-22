@@ -1,32 +1,20 @@
 ## Zubeen Khalid
-**MSc Applied Data Science with Distinction** - Anglia Ruskin University
+**MSc Applied Data Science** - Anglia Ruskin University
 
-I am a career changer transitioning into data, with a background in education and a recently completed MSc with Distinction. 
-Before moving into data science, I worked as a teaching assistant, an experience that sharpened my ability to explain complex ideas clearly to different audiences, a skill I bring directly into 
-how I document and present my analytical work.
+Data and AI practitioner with an MSc in Applied Data Science with Distinction from Anglia Ruskin University. I build machine learning solutions, data pipelines, and AI-enabled automation with a strong focus on responsible AI governance, holding ISO 42001 certification in AI Management Systems, a standard held by relatively few practitioners. My background in education sharpened my ability to explain complex analytical findings clearly to non-technical audiences, which runs through how I document and present all my work. Currently seeking entry-level roles in data analytics, business intelligence, or AI.
 
-I build data and machine learning solutions with a strong focus on responsible AI, holding an ISO 42001 AI Management Systems certification and 
-practical experience deploying AI-enabled automation in real business workflows.
-
-I am currently looking for Data Analyst roles where I can apply my skills in data analysis, visualisation, machine learning, and AI governance to real business problems.
+### Dissertation: 
+RAG-LLM for Generating Discharge Summaries for Post-Surgical Cancer Patients (MIMIC-IV Dataset), fine-tuned three open-source LLMs using LoRA and built a hybrid RAG pipeline; evaluated using ROUGE, BLEU, and BERTScore achieving semantic fidelity above F1 0.78.
 
 ### What I Work With
-- Python
-- SQL
-- Excel
-- Power Query
-- Streamlit
-- Scikit-learn
-- Prophet
-- Pandas
-- Matplotlib
-- Seaborn
-- Microsoft Power Automate
-- AI Builder
+- Programming: Python (Pandas, Scikit-learn, Matplotlib, Seaborn), SQL, Excel, Power Query
+- ML & AI: Scikit-learn, Prophet, SARIMA, HuggingFace, LoRA, Prompt Engineering
+- Deployment & Tools: Streamlit, Git, Power Automate, AI Builder
+- Governance: ISO 42001, GDPR, Responsible AI frameworks
 
 ## Projects
 
-  **[AI Request Triage & Automation System](https://github.com/zubeen84/ai-request-triage-power-automate)**
+**[AI Request Triage & Automation System](https://github.com/zubeen84/ai-request-triage-power-automate)**
 AI-powered automation pipeline built in Microsoft Power Automate using NLP sentiment analysis to intelligently route workplace requests, reducing manual processing time by 90%.
 
 **[Sales Forecasting Dashboard](https://github.com/zubeen84/sales_forecasting_dashboard)** · [Live App](https://salesforecastingdashboard-2rhmw5d3ejmqsnbxrbmu9j.streamlit.app/)
@@ -39,7 +27,7 @@ End-to-end machine learning application comparing six classification models for 
 Deep-dive SARIMA and Prophet modelling across three product categories, with validated forecasts and business recommendations for inventory and procurement planning.
 
 **[Diabetes Prediction - ML Notebook](https://github.com/zubeen84/Machine-Learning-Model-for-Diabetes-Prediction)**
-Full data science workflow covering preprocessing, class imbalance handling, model training and evaluation across six algorithms, with clinical context throughout.
+The research and modelling notebook underlying the live Diabetes Risk Predictor app, full workflow covering preprocessing, class imbalance handling, and evaluation across six algorithms.
 
 **[Sales Analysis - Excel](https://github.com/zubeen84/Sales-Analysis-Excel)**
 Interactive executive dashboard built in Excel using Power Query, pivot tables and slicers, analysing 10,000+ sales records for seasonal trends and regional demand patterns.
@@ -48,7 +36,6 @@ Interactive executive dashboard built in Excel using Power Query, pivot tables a
 
 - MSc Applied Data Science Distinction - Anglia Ruskin University
 - AI Bootcamp - Opportunity Networks
-- ARU Edge Enterprise Sprint - currently enrolled, building an AI consultancy practice
 - ISO 42001 AI Management Systems Certified
 - AI+ Foundation Certified
 - Prompt Engineering Level 1 Certified
