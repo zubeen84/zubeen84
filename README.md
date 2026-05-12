@@ -1,16 +1,39 @@
 ## Zubeen Khalid
 **MSc Applied Data Science** - Anglia Ruskin University
 
-Data and AI practitioner with an MSc in Applied Data Science with Distinction from Anglia Ruskin University. I build machine learning solutions, data pipelines, and AI-enabled automation with a strong focus on responsible AI governance, holding ISO 42001 certification in AI Management Systems, a standard held by relatively few practitioners. My background in education sharpened my ability to explain complex analytical findings clearly to non-technical audiences, which runs through how I document and present all my work. Currently seeking entry-level roles in data analytics, business intelligence, or AI.
 
-### Dissertation: 
-RAG-LLM for Generating Discharge Summaries for Post-Surgical Cancer Patients (MIMIC-IV Dataset), fine-tuned three open-source LLMs using LoRA and built a hybrid RAG pipeline; evaluated using ROUGE, BLEU, and BERTScore achieving semantic fidelity above F1 0.78.
+Data, AI and Automation practitioner with an MSc in Applied Data Science 
+with Distinction from Anglia Ruskin University. I build machine learning 
+solutions, data pipelines, and AI-enabled automation systems: from 
+predictive models to no-code Power Platform workflows that solve real 
+business problems. 
+
+My work is underpinned by a strong focus on responsible 
+AI governance, holding ISO 42001 certification in AI Management Systems, 
+a standard held by relatively few practitioners. My background in education 
+sharpened my ability to explain complex analytical findings clearly to 
+non-technical audiences, which runs through how I document and present all 
+my work. Currently seeking roles in data analytics, AI, or automation.
+
+### Dissertation
+
+RAG-LLM for Generating Discharge Summaries for Post-Surgical Cancer 
+Patients (MIMIC-IV Dataset), fine-tuned three open-source LLMs from HuggingFace using LoRA 
+and built a hybrid RAG pipeline; evaluated using ROUGE, BLEU, and 
+BERTScore achieving semantic fidelity above F1 0.78.
 
 ### What I Work With
-- Programming: Python (Pandas, Scikit-learn, Matplotlib, Seaborn), SQL, Excel, Power Query
-- ML & AI: Scikit-learn, Prophet, SARIMA, HuggingFace, LoRA, Prompt Engineering
-- Deployment & Tools: Streamlit, Git, Power Automate, AI Builder
-- Governance: ISO 42001, GDPR, Responsible AI frameworks
+
+- **Programming:** Python (Pandas, Scikit-learn, Matplotlib, Seaborn), 
+  SQL, Excel, Power Query
+- **ML & AI:** Scikit-learn, Prophet, SARIMA, HuggingFace, LoRA, 
+  Prompt Engineering
+- **Automation:** Microsoft Power Automate, AI Builder, SharePoint, 
+  Microsoft Approvals
+- **Deployment & Tools:** Streamlit, Git
+- **Governance:** ISO 42001, GDPR, Responsible AI frameworks
+
+
 
 ## Projects
 
