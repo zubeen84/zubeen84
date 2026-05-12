@@ -14,6 +14,11 @@ RAG-LLM for Generating Discharge Summaries for Post-Surgical Cancer Patients (MI
 
 ## Projects
 
+**[Power Automate AI Document Chase](https://github.com/zubeen84/power-automate-ai-document-chase)** 
+AI-assisted document collection system built for a UK accounting practice using Microsoft Power Automate, AI Builder and SharePoint. Tiered 
+escalation logic drafts personalised client reminders with human approval on urgent messages; recovering an estimated 250 hours of staff capacity 
+per year.
+
 **[AI Request Triage & Automation System](https://github.com/zubeen84/ai-request-triage-power-automate)**
 AI-powered automation pipeline built in Microsoft Power Automate using NLP sentiment analysis to intelligently route workplace requests, reducing manual processing time by 90%.
 
