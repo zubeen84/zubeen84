@@ -45,6 +45,9 @@ per year.
 **[AI Request Triage & Automation System](https://github.com/zubeen84/ai-request-triage-power-automate)**
 AI-powered automation pipeline built in Microsoft Power Automate using NLP sentiment analysis to intelligently route workplace requests, reducing manual processing time by 90%.
 
+**[Olist Ecommerce SQL Analysis](https://github.com/zubeen84/olist-ecommerce-sql-analysis)**
+SQL analysis of 100,000 real orders from Olist, a Brazilian e-commerce marketplace. Ten business questions answered across revenue, delivery, seller quality and customer behaviour using DuckDB, pandas and Python.
+
 **[Sales Forecasting Dashboard](https://github.com/zubeen84/sales_forecasting_dashboard)** · [Live App](https://salesforecastingdashboard-2rhmw5d3ejmqsnbxrbmu9j.streamlit.app/)
 36-month demand forecasting across three product categories using SARIMA and Prophet, presented through a live interactive business intelligence dashboard built with Streamlit and Plotly.
 
